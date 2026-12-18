@@ -1,0 +1,50 @@
+export const BRAND = {
+  name: 'LEO Pre-Owned Cars',
+  shortName: 'LEO',
+  tagline: 'Great Cars. Smarter Choices.',
+  concept: 'Confidence Comes Standard',
+  logo: {
+    local: '/images/leo-logo.png',
+    fallback: 'https://www.legendaryone.in/logo.png',
+    alt: 'LEO Pre-Owned Cars official logo',
+  },
+  contact: {
+    businessName: 'LEO Pre-Owned Cars',
+    location: 'Sample Pre-Owned Automobile Showroom, Tamil Nadu, India',
+    phone: '+91 XXXXX XXXXX',
+    email: 'cars@example.com',
+    hours: 'Monday–Sunday, 9:00 AM–7:30 PM',
+    utilityLabel: 'Pre-Owned Vehicle Discovery',
+    utilitySecondary: 'Showroom Enquiries',
+  },
+  navLinks: [
+    { label: 'Home', href: '#home' },
+    { label: 'Browse Cars', href: '#browse-cars' },
+    { label: 'Compare Cars', href: '#compare-cars' },
+    { label: 'Sell Your Car', href: '#sell-your-car' },
+    { label: 'Car Exchange', href: '#car-exchange' },
+    { label: 'About', href: '#about' },
+    { label: 'Contact', href: '#contact' },
+  ],
+  primaryCta: {
+    label: 'Find Your Car',
+    href: '#quick-finder',
+  },
+  notices: {
+    generalDataset: 'All vehicles, prices and specifications are illustrative demonstration listings.',
+    priceNotice: 'Illustrative sample price — not a current vehicle offer or verified market valuation.',
+    budgetNotice: 'All displayed budget tiers and prices are demonstration figures, not quotations or verified market values.',
+    inspectionDisclaimer: 'This section demonstrates possible inspection information. No listed vehicle has undergone a verified inspection.',
+    financingDisclaimer: 'This demonstration does not offer loans, calculate actual financing eligibility or provide financial quotations.',
+    enquiryDisclaimer: 'This is a demonstration enquiry interface. No information is collected, stored or submitted.',
+    testimonialsDisclaimer: 'Fictional demonstration testimonials — not verified customer reviews.',
+    statsDisclaimer: 'All figures are fictional demonstration metrics and do not represent verified dealership performance.',
+    footerDisclaimer:
+      'This website represents a fictional pre-owned automobile business created exclusively for demonstration, portfolio and client presentation purposes. All vehicle listings, prices, specifications and condition information are illustrative.',
+  },
+  developerCredit: {
+    prefix: 'Crafted By',
+    name: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+  },
+};

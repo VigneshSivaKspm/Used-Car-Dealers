@@ -1,0 +1,116 @@
+/* Refined motion & transitions respecting prefers-reduced-motion */
+
+.leo-card-hover {
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 280ms ease;
+}
+
+.leo-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: #C2D3DC;
+}
+
+.leo-img-zoom img {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.leo-img-zoom:hover img {
+  transform: scale(1.035);
+}
+
+.leo-btn-transition {
+  transition: background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease,
+    transform 160ms ease,
+    box-shadow 200ms ease;
+}
+
+.leo-btn-transition:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+@keyframes leoModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes leoBackdropIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.leo-modal-panel {
+  animation: leoModalIn 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.leo-modal-backdrop {
+  animation: leoBackdropIn 200ms ease forwards;
+}
+
+@keyframes leoPulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(85, 198, 163, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(85, 198, 163, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(85, 198, 163, 0);
+  }
+}
+
+.leo-hotspot-dot {
+  animation: leoPulseRing 2.6s infinite;
+}
+
+/* Developer Credit gradient text with solid fallback */
+.developer-credit-link {
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 200ms ease, filter 200ms ease;
+}
+
+.developer-credit-link:hover,
+.developer-credit-link:focus-visible {
+  opacity: 0.92;
+  filter: brightness(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .leo-card-hover,
+  .leo-img-zoom img,
+  .leo-btn-transition,
+  .leo-modal-panel,
+  .leo-modal-backdrop,
+  .leo-hotspot-dot {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

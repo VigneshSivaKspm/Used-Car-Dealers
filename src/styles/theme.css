@@ -1,0 +1,44 @@
+:root {
+  /* LEO Pre-Owned Cars Design System */
+  --color-primary: #164B63;
+  --color-primary-hover: #123D51;
+  --color-secondary: #183044;
+  --color-accent: #55C6A3;
+  --color-accent-dark: #2D9C7A;
+  --color-amber: #E4A84B;
+  --color-amber-soft: #FDF6E9;
+
+  --color-bg-main: #FAFBFC;
+  --color-bg-white: #FFFFFF;
+  --color-bg-mist: #EDF3F6;
+  --color-bg-mint: #E5F4EE;
+  --color-bg-dark: #112735;
+
+  --color-text-primary: #202C35;
+  --color-text-secondary: #657480;
+  --color-border: #DCE5EA;
+
+  /* Typography */
+  --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Surfaces */
+  --max-width-container: 1440px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 2px 10px -2px rgba(24, 48, 68, 0.06), 0 1px 3px 0 rgba(24, 48, 68, 0.04);
+  --shadow-card-hover: 0 14px 28px -8px rgba(22, 75, 99, 0.14), 0 4px 10px -2px rgba(24, 48, 68, 0.06);
+  --shadow-modal: 0 24px 48px -12px rgba(17, 39, 53, 0.28);
+
+  /* Mandatory Fixed Legendary One Developer Credit Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
